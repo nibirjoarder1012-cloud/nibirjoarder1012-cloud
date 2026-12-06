@@ -14,14 +14,14 @@
 </p>
 
 <p align="center">
-  <a href="https://unigigbd.com"><img src="https://img.shields.io/badge/UniGig-Live-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="UniGig" /></a>
-  <a href="https://github.com/nibirjoarder1012-cloud"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://unigigbd.com"><img src="https://img.shields.io/badge/Visit_UniGig-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="UniGig" /></a>
+  <a href="https://github.com/nibirjoarder1012-cloud?tab=repositories"><img src="https://img.shields.io/badge/My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
 
 <!-- ============ ABOUT ============ -->
-## 👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
 ```bash
 $ whoami
@@ -35,12 +35,15 @@ practicing  : C / C++, Data Structures & Algorithms, CTFs
 mission     : Build technology with real social impact in Bangladesh
 ```
 
-I like understanding how systems work, and then testing how they break, **legally and ethically**. My projects focus on protecting everyday people from online scams and creating opportunities for students.
+<p align="center">
+  I like understanding how systems work, and then testing how they break, <b>legally and ethically</b>.<br/>
+  My projects focus on protecting everyday people from online scams and creating opportunities for students.
+</p>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
 
 <!-- ============ PROJECTS ============ -->
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
 
 <table>
   <tr>
@@ -67,12 +70,12 @@ I like understanding how systems work, and then testing how they break, **legall
   </tr>
 </table>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
 
 <!-- ============ TECH STACK ============ -->
-## 🛠️ Tech Stack
+<h2 align="center">🛠️ Tech Stack</h2>
 
-<table>
+<table align="center">
   <tr>
     <td width="20%"><b>Languages</b></td>
     <td><img src="https://skillicons.dev/icons?i=c,cpp,js,php&theme=dark" alt="Languages" /></td>
@@ -87,10 +90,10 @@ I like understanding how systems work, and then testing how they break, **legall
   </tr>
 </table>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
 
 <!-- ============ SECURITY ============ -->
-## 🔐 Cybersecurity Focus
+<h2 align="center">🔐 Cybersecurity Focus</h2>
 
 <table>
   <tr>
@@ -101,10 +104,10 @@ I like understanding how systems work, and then testing how they break, **legall
   </tr>
 </table>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
 
 <!-- ============ LEARNING ============ -->
-## 🎯 Currently Learning
+<h2 align="center">🎯 Currently Learning</h2>
 
 | Area | Goal |
 | :-- | :-- |
@@ -113,10 +116,10 @@ I like understanding how systems work, and then testing how they break, **legall
 | **Linux & Networking** | Understand systems and networks from the ground up |
 | **Offensive Security** | Practical CTF rooms and secure coding fundamentals |
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
 
 <!-- ============ STATS ============ -->
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=nibirjoarder1012-cloud&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9" alt="GitHub Stats" />
@@ -131,10 +134,10 @@ I like understanding how systems work, and then testing how they break, **legall
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nibirjoarder1012-cloud&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff&area=true&area_color=00ff88&hide_border=true" alt="Contribution Graph" />
 </p>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
 
 <!-- ============ CONNECT ============ -->
-## 🤝 Let's Connect
+<h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
   <a href="https://github.com/nibirjoarder1012-cloud"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -147,7 +150,6 @@ I like understanding how systems work, and then testing how they break, **legall
 
 <p align="center"><i>"Security is not a product, but a process."</i></p>
 
-<!-- ============ FOOTER ============ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:0b3d2e,100:0d1117&height=120&section=footer" width="100%" alt="Footer" />
 </p>
