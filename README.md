@@ -1,51 +1,76 @@
-# 👋 Hey, I'm Nibir Joarder
-
-### 🔐 Aspiring Cybersecurity Professional | CSE Student
-
+<!-- Banner: no image upload needed, this renders from a URL -->
 <p align="center">
-  <img src="assets/cyber-banner.png" width="100%" alt="Nibir Joarder - Cybersecurity Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff88&height=200&section=header&text=Nibir%20Joarder&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Cybersecurity%20Professional%20%7C%20CSE%20Student&descSize=18&descAlignY=60" width="100%" alt="Nibir Joarder - Cybersecurity Banner" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=nibirjoarder1012-cloud&label=PROFILE%20VIEWS&color=00ff88&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff88?style=flat-square" alt="Cybersecurity Focus" />
+  <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-181717?style=flat-square" alt="Location" />
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-I'm a Computer Science and Engineering student at **East West University, Bangladesh**, passionate about Cybersecurity, Ethical Hacking, and Technology.
+I'm a Computer Science and Engineering student at **East West University, Bangladesh**, passionate about Cybersecurity, Ethical Hacking, and building technology that helps people in Bangladesh.
 
-I enjoy exploring how systems work, solving problems, and building projects that solve real-world challenges.
+I enjoy exploring how systems work, breaking them (legally!) to understand them, and building projects that solve real-world problems.
 
 - 🎓 CSE Student at East West University
-- 🔐 Interested in Cybersecurity & Ethical Hacking
+- 🔐 Learning Ethical Hacking, Web Security & Network Security
 - 🌐 Exploring Linux and Computer Networking
-- 💻 Practicing C and C++ Programming
-- 🧠 Improving Problem-Solving Skills
+- 💻 Practicing C/C++ and competitive programming
+- 🛡️ Building tools against phishing and scams in Bangladesh
 - 🚀 Building **UniGig**, a student-focused freelancing platform
+
+---
+
+## 🚀 Featured Projects
+
+### 🎓 UniGig — Student Freelancing Platform
+A campus freelancing marketplace connecting university students in Bangladesh with freelance and part-time work.
+
+<a href="https://unigigbd.com">
+  <img src="https://img.shields.io/badge/Visit_UniGig-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit UniGig" />
+</a>
+
+### 🛡️ ScamLens AI — Phishing & Scam Detector
+Detects phishing and scam messages in **English, Bangla and Banglish**. Built for the MU CSE FEST 2026 hackathon (CyberTech & Digital Trust track).
+
+<!-- Replace the link below with your real repo URL -->
+<a href="https://github.com/nibirjoarder1012-cloud/REPO-NAME">
+  <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="ScamLens AI repo" />
+</a>
+
+### 🔍 CyberRokkha — Scam & Phishing Checker
+A Bangladesh-focused scam/phishing checker powered by the Gemini API.
+
+<!-- Replace the link below with your real repo URL -->
+<a href="https://github.com/nibirjoarder1012-cloud/REPO-NAME">
+  <img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="CyberRokkha repo" />
+</a>
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-**Programming Languages**
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,js" alt="C, C++, JavaScript" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,php" alt="C, C++, JavaScript, PHP" />
 </p>
 
 **Web Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=html,css,laravel,mysql" alt="HTML, CSS, Laravel, MySQL" />
 </p>
 
 **Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git, GitHub, VS Code and Linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git, GitHub, VS Code, Linux" />
 </p>
 
 ---
@@ -53,32 +78,17 @@ I enjoy exploring how systems work, solving problems, and building projects that
 ## 🔐 Cybersecurity Interests
 
 <p>
-  <img src="https://img.shields.io/badge/Ethical_Hacking-00ff88?style=flat-square&logo=hackthebox&logoColor=black" />
-  <img src="https://img.shields.io/badge/Network_Security-00ff88?style=flat-square&logo=cisco&logoColor=black" />
-  <img src="https://img.shields.io/badge/Web_Security-00ff88?style=flat-square&logo=owasp&logoColor=black" />
-  <img src="https://img.shields.io/badge/CTF-00ff88?style=flat-square&logo=tryhackme&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ethical_Hacking-00ff88?style=flat-square&logo=hackthebox&logoColor=black" alt="Ethical Hacking" />
+  <img src="https://img.shields.io/badge/Network_Security-00ff88?style=flat-square&logo=cisco&logoColor=black" alt="Network Security" />
+  <img src="https://img.shields.io/badge/Web_Security-00ff88?style=flat-square&logo=owasp&logoColor=black" alt="Web Security" />
+  <img src="https://img.shields.io/badge/CTF-00ff88?style=flat-square&logo=tryhackme&logoColor=black" alt="CTF" />
 </p>
 
-- Ethical Hacking
-- Web Application Security
+- Ethical Hacking & Web Application Security
 - Network Security
 - Linux & Command Line
 - Bug Bounty Hunting
 - Capture The Flag (CTF)
-
----
-
-## 🚀 Featured Project
-
-### UniGig — Student Freelancing Platform
-
-A student-focused platform connecting university students across Bangladesh with freelancing and part-time work opportunities.
-
-<p>
-  <a href="https://unigigbd.com">
-    <img src="https://img.shields.io/badge/Visit_UniGig-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit UniGig" />
-  </a>
-</p>
 
 ---
 
@@ -102,7 +112,7 @@ A student-focused platform connecting university students across Bangladesh with
 - SQL and Database Management
 - Linux and Computer Networking
 - Cybersecurity Fundamentals
-- Practical CTF Challenges
+- Practical CTF Challenges (TryHackMe / Hack The Box)
 
 ---
 
@@ -111,4 +121,13 @@ A student-focused platform connecting university students across Bangladesh with
 <p>
   <a href="https://github.com/nibirjoarder1012-cloud">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a
+  </a>
+  <!-- Add the ones you use, then remove this comment:
+  <a href="https://www.linkedin.com/in/YOUR-USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR-EMAIL">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  -->
+</p>
