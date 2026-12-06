@@ -119,19 +119,10 @@ mission     : Build technology with real social impact in Bangladesh
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
 
 <!-- ============ STATS ============ -->
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nibirjoarder1012-cloud&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nibirjoarder1012-cloud&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff88&text_color=c9d1d9" alt="Top Languages" />
-</p>
+<h2 align="center">📊 GitHub Activity</h2>
 
 <p align="center">
   <img width="80%" src="https://streak-stats.demolab.com?user=nibirjoarder1012-cloud&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF88&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nibirjoarder1012-cloud&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff&area=true&area_color=00ff88&hide_border=true" alt="Contribution Graph" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ff88,100:0d1117&height=2" width="100%" alt="" />
