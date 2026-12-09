@@ -1,274 +1,306 @@
 
-<!--
-========================================================
- NIBIR.SYS — PERSONAL DIGITAL IDENTITY
- Designed for: Nibir Joarder
- Theme: Cyber Intelligence / Acid Green / Dark Minimal
-========================================================
--->
+<!-- ===================== HERO SECTION ===================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:080B0A,45:10251B,100:00FF88&text=NIBIR.SYS&fontSize=65&fontColor=E9FFF2&fontAlignY=42&desc=PERSONAL%20CYBERSECURITY%20INTERFACE&descSize=13&descAlignY=66&descColor=00FF88" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:0b3d2e,100:00ff88&height=230&section=header&text=Nibir%20Joarder&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=CYBERSECURITY%20%7C%20ETHICAL%20HACKING%20%7C%20TECH%20INNOVATION&descSize=15&descAlignY=60&descColor=00ff88" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=650&lines=SYSTEM+INITIALIZED...;IDENTITY%3A+NIBIR+JOARDER;ASPIRING+CYBERSECURITY+PROFESSIONAL;ETHICAL+HACKING+%2F+WEB+SECURITY;BUILDING+TECHNOLOGY+FOR+REAL+IMPACT" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00FF88&center=true&vCenter=true&width=700&lines=Aspiring+Cybersecurity+Professional;CSE+Student+%40+East+West+University;Exploring+Web+Security+%26+Bug+Bounty;Learning+Linux+%7C+Networking+%7C+CTF;Building+Technology+for+Bangladesh" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF88?style=flat-square&labelColor=101916"/>
-<img src="https://img.shields.io/badge/IDENTITY-VERIFIED-00FF88?style=flat-square&labelColor=101916"/>
-<img src="https://komarev.com/ghpvc/?username=nibirjoarder1012-cloud&style=flat-square&color=00FF88&label=VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=nibirjoarder1012-cloud&label=PROFILE+VIEWS&color=00ff88&style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-00ff88?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/LOCATION-BANGLADESH-00ff88?style=for-the-badge&labelColor=050505"/>
 
 <br/><br/>
 
 <a href="https://unigigbd.com">
-<img src="https://img.shields.io/badge/01_UNIGIG-00FF88?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+<img src="https://img.shields.io/badge/EXPLORE_UNIGIG-00ff88?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 <a href="https://github.com/nibirjoarder1012-cloud?tab=repositories">
-<img src="https://img.shields.io/badge/02_REPOSITORIES-151D19?style=for-the-badge&logo=github&logoColor=00FF88"/>
+<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
----
+<br/>
 
-## `01 / OPERATOR PROFILE`
+<!-- ===================== ABOUT ME ===================== -->
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00ff88,100:050505&height=2&section=header" width="100%"/>
 
-### Nibir Joarder
+<h2 align="center">⚡ ABOUT ME</h2>
 
-**CSE Student · Cybersecurity Enthusiast · Technology Builder**
+```bash
+┌──(nibir㉿kali)-[~]
+└─$ whoami
 
-I am a Computer Science and Engineering student at East West University, Bangladesh.
+Name        : Nibir Joarder
+Role        : CSE Student
+University  : East West University, Bangladesh
+Interest    : Cybersecurity & Ethical Hacking
+Exploring   : Web Security, Linux, Networking, CTF
+Building    : UniGig, ScamLens AI, CyberRokkha
+Languages   : C, C++, JavaScript, PHP
+Mission     : Build technology that creates real impact.
+```
 
-Interested in understanding how systems work, identifying security weaknesses, and building technology that solves real-world problems.
-
-Currently exploring the intersection of cybersecurity, software engineering and artificial intelligence.
+<p align="center">
+  I love understanding how systems work, discovering vulnerabilities, and learning how to secure them.
+  <br/>
+  My goal is to become a skilled cybersecurity professional and build technology that solves real-world problems.
+  <br/><br/>
+  <b>Think. Explore. Build. Secure.</b>
+</p>
 
 <br/>
 
-`THINK DEEPLY. BUILD SMART. SECURE SYSTEMS.`
+<!-- ===================== PROJECTS ===================== -->
 
-</td>
-<td width="40%" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00ff88,100:050505&height=2" width="100%"/>
 
-```yaml
-operator:
-  name: Nibir Joarder
-  role: CSE Student
-  university: East West University
-  country: Bangladesh
-
-interests:
-  - Cybersecurity
-  - Ethical Hacking
-  - Web Security
-  - Linux
-  - Networking
-  - Bug Bounty
-
-currently:
-  - C / C++
-  - JavaScript
-  - SQL
-  - CTF
-```
-
-</td>
-</tr>
-</table>
-
-## `02 / ACTIVE OPERATIONS`
-
-<sub>PROJECTS • DEVELOPMENT • INNOVATION</sub>
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### `01` / 🎓 UniGig
+<h3 align="center">🎓 UniGig</h3>
 
-**Student Opportunity Platform**
+<p align="center">
+<img src="https://img.shields.io/badge/PROJECT-MARKETPLACE-00ff88?style=flat-square"/>
+</p>
 
-A Bangladesh-wide student freelancing marketplace connecting university students with freelance and part-time opportunities.
+<p align="center">
+A student freelancing marketplace connecting university students across Bangladesh with freelance and part-time opportunities.
+</p>
 
-`MARKETPLACE` `WEB APP` `STARTUP`
+<p align="center">
+<b>Focus:</b> Marketplace · Web Development · Security
+</p>
 
+<p align="center">
 <a href="https://unigigbd.com">
-<img src="https://img.shields.io/badge/OPEN_PROJECT-00FF88?style=flat-square&logo=googlechrome&logoColor=black"/>
+<img src="https://img.shields.io/badge/VISIT_WEBSITE-00ff88?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
+</p>
 
 </td>
+
 <td width="50%" valign="top">
 
-### `02` / 🛡️ ScamLens AI
+<h3 align="center">🛡️ ScamLens AI</h3>
 
-**AI-Powered Scam Detection**
+<p align="center">
+<img src="https://img.shields.io/badge/PROJECT-AI_SECURITY-00ff88?style=flat-square"/>
+</p>
 
+<p align="center">
 An AI-powered phishing and scam detection concept designed to analyze suspicious English, Bangla and Banglish messages.
+</p>
 
-`ARTIFICIAL INTELLIGENCE` `PHISHING` `DIGITAL TRUST`
+<p align="center">
+<b>Focus:</b> AI · Phishing Detection · Digital Trust
+</p>
 
+<p align="center">
 <a href="https://github.com/nibirjoarder1012-cloud?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPOS-151D19?style=flat-square&logo=github"/>
+<img src="https://img.shields.io/badge/EXPLORE_REPOS-181717?style=for-the-badge&logo=github"/>
 </a>
+</p>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### `03` / 🔍 CyberRokkha
+<h3 align="center">🔍 CyberRokkha</h3>
 
-**Bangladesh-Focused Scam Checker**
+<p align="center">
+<img src="https://img.shields.io/badge/PROJECT-CYBER_SECURITY-00ff88?style=flat-square"/>
+</p>
 
-A scam and phishing checker powered by Gemini API to help people identify suspicious messages and links.
+<p align="center">
+A Bangladesh-focused scam and phishing checker powered by Gemini API to help people identify suspicious messages and links.
+</p>
 
-`GEMINI API` `SCAM DETECTION` `WEB`
+<p align="center">
+<b>Focus:</b> Gemini API · Scam Detection · Web
+</p>
 
+<p align="center">
 <a href="https://github.com/nibirjoarder1012-cloud?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPOS-151D19?style=flat-square&logo=github"/>
+<img src="https://img.shields.io/badge/EXPLORE_REPOS-181717?style=for-the-badge&logo=github"/>
 </a>
+</p>
 
 </td>
+
 <td width="50%" valign="top">
 
-### `04` / ⚙️ Next Mission
+<h3 align="center">💡 Future Projects</h3>
 
-**Research & Development**
+<p align="center">
+<img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-00ff88?style=flat-square"/>
+</p>
 
-Exploring new ideas in cybersecurity, automation, software engineering and AI-powered applications.
+<p align="center">
+Exploring new ideas in cybersecurity, ethical hacking, software engineering and AI-powered applications.
+</p>
 
-`RESEARCH` `INNOVATION` `DEVELOPMENT`
-
-<img src="https://img.shields.io/badge/STATUS-ONGOING-00FF88?style=flat-square&labelColor=101916"/>
+<p align="center">
+<b>Focus:</b> Innovation · Research · Development
+</p>
 
 </td>
 </tr>
 </table>
 
-## `03 / TECHNICAL ARSENAL`
+<br/>
 
-<sub>LANGUAGES • FRAMEWORKS • ENVIRONMENT</sub>
+<!-- ===================== TECH STACK ===================== -->
 
-**Programming Languages**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00ff88,100:050505&height=2" width="100%"/>
 
-<p>
+<h2 align="center">🛠️ TECH STACK</h2>
+
+<h3 align="center">Programming Languages</h3>
+
+<p align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,js,php&theme=dark"/>
 </p>
 
-**Web & Database**
+<h3 align="center">Web Development & Database</h3>
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,mysql,firebase&theme=dark"/>
 </p>
 
-**Development Environment**
+<h3 align="center">Tools & Environment</h3>
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=linux,kali,git,github,vscode,vercel&theme=dark"/>
 </p>
 
-## `04 / SECURITY INTERESTS`
+<br/>
+
+<!-- ===================== CYBERSECURITY ===================== -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00ff88,100:050505&height=2" width="100%"/>
+
+<h2 align="center">🔐 CYBERSECURITY INTERESTS</h2>
 
 <table width="100%">
 <tr>
 <td align="center" width="25%">
-<h3>01</h3>
-<b>WEB SECURITY</b>
-<br/><sub>OWASP · HTTP · Authentication</sub>
+<h3>🌐</h3>
+<b>Web Security</b>
+<br/>
+<sub>OWASP Top 10 · Authentication · Vulnerabilities</sub>
 </td>
+
 <td align="center" width="25%">
-<h3>02</h3>
-<b>NETWORKING</b>
-<br/><sub>TCP/IP · DNS · Traffic</sub>
+<h3>🐧</h3>
+<b>Linux</b>
+<br/>
+<sub>Terminal · Shell · Permissions</sub>
 </td>
+
 <td align="center" width="25%">
-<h3>03</h3>
-<b>LINUX</b>
-<br/><sub>CLI · Shell · Permissions</sub>
+<h3>🔗</h3>
+<b>Networking</b>
+<br/>
+<sub>TCP/IP · DNS · HTTP · Network Analysis</sub>
 </td>
+
 <td align="center" width="25%">
-<h3>04</h3>
-<b>BUG BOUNTY</b>
-<br/><sub>CTF · Vulnerability Research</sub>
+<h3>🚩</h3>
+<b>CTF & Bug Bounty</b>
+<br/>
+<sub>Practical Labs · Ethical Hacking</sub>
 </td>
 </tr>
 </table>
 
-## `05 / LEARNING PROTOCOL`
+<br/>
 
-<sub>CURRENT DEVELOPMENT ROADMAP</sub>
+<!-- ===================== CURRENTLY LEARNING ===================== -->
 
-| DOMAIN | OBJECTIVE | STATUS |
-|:---|:---|:---|
-| C++ & DSA | Problem Solving | Learning |
-| JavaScript | Web Development | Learning |
-| SQL & PHP | Backend Development | Learning |
-| Linux | System Fundamentals | Learning |
-| Networking | Network Fundamentals | Learning |
-| Web Security | OWASP & Security Labs | Exploring |
-| Bug Bounty | Responsible Disclosure | Exploring |
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00ff88,100:050505&height=2" width="100%"/>
 
-## `06 / GITHUB INTELLIGENCE`
-
-<sub>CONTRIBUTIONS • ACTIVITY • STATISTICS</sub>
+<h2 align="center">🎯 CURRENTLY LEARNING</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nibirjoarder1012-cloud&show_icons=true&hide_border=true&bg_color=080B0A&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9&ring_color=00FF88"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nibirjoarder1012-cloud&layout=compact&hide_border=true&bg_color=080B0A&title_color=00FF88&text_color=C9D1D9"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=nibirjoarder1012-cloud&hide_border=true&background=080B0A&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=68776E"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nibirjoarder1012-cloud&bg_color=080B0A&color=00FF88&line=00FF88&point=FFFFFF&area=true&hide_border=true"/>
+| AREA | LEARNING GOALS |
+|:---:|:---|
+| 💻 Programming | C++ & Data Structures |
+| 🌐 Web Development | JavaScript, PHP & SQL |
+| 🐧 Linux | Linux Administration & CLI |
+| 🔗 Networking | Network Fundamentals |
+| 🔐 Security | Web Security & OWASP |
+| 🚩 Practical | CTF & Bug Bounty |
 
 </div>
 
-## `07 / ESTABLISH CONNECTION`
+<br/>
+
+<!-- ===================== GITHUB STATS ===================== -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00ff88,100:050505&height=2" width="100%"/>
+
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-### HAVE AN IDEA? LET'S BUILD SOMETHING.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nibirjoarder1012-cloud&show_icons=true&theme=transparent&hide_border=true&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&ring_color=00ff88"/>
 
-Interested in cybersecurity, technology, collaboration or innovative projects?
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nibirjoarder1012-cloud&layout=compact&theme=transparent&hide_border=true&title_color=00ff88&text_color=c9d1d9"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=nibirjoarder1012-cloud&theme=transparent&hide_border=true&ring=00ff88&fire=00ff88&currStreakLabel=00ff88&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nibirjoarder1012-cloud&bg_color=050505&color=00ff88&line=00ff88&point=ffffff&area=true&hide_border=true"/>
+
+</div>
 
 <br/>
 
+<!-- ===================== CONNECT ===================== -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:00ff88,100:050505&height=2" width="100%"/>
+
+<h2 align="center">🤝 LET'S CONNECT</h2>
+
+<p align="center">
 <a href="https://github.com/nibirjoarder1012-cloud">
-<img src="https://img.shields.io/badge/GITHUB-00FF88?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-<a href="https://unigigbd.com">
-<img src="https://img.shields.io/badge/UNIGIG-151D19?style=for-the-badge&logo=googlechrome&logoColor=00FF88"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
+<a href="https://unigigbd.com">
+<img src="https://img.shields.io/badge/UniGig-00ff88?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-151D19?style=for-the-badge&logo=linkedin&logoColor=00FF88"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+</p>
 
-<br/><br/>
+<br/>
 
-```text
-[ END OF TRANSMISSION ]
+<p align="center">
+<i>"Security is not a product, but a process."</i>
+</p>
 
-SECURITY IS NOT A PRODUCT,
-BUT A PROCESS.
+<h3 align="center">⚡ THINK • EXPLORE • BUILD • SECURE ⚡</h3>
 
-— NIBIR JOARDER
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:10251B,100:080B0A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:0b3d2e,100:050505&height=120&section=footer" width="100%"/>
 
 </div>
